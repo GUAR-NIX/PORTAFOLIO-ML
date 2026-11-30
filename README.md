@@ -36,8 +36,12 @@ Six projects on public data with confidence intervals, explicit baselines and te
 
 ```bash
 git clone https://github.com/GUAR-NIX/PORTAFOLIO-ML.git
-cd PORTAFOLIO-ML/<project>
+cd PORTAFOLIO-ML
+python scripts/artifacts.py fetch --project <project>   # trained models and processed tables, SHA-256 checked
+cd <project>
 ```
+
+Trained models and processed tables are not stored in Git: they are assets of the [`artifacts-v1` release](https://github.com/GUAR-NIX/PORTAFOLIO-ML/releases/tag/artifacts-v1), listed with their size and SHA-256 in [`artifacts.json`](artifacts.json).
 
 Each project has its own README, tests and `docs/GUIA_PASO_A_PASO.md` (Spanish). Raw data are not versioned: a script gets them from
 the official source. The English page of each project is a summary; the full documentation is in Spanish.

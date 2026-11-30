@@ -210,7 +210,7 @@ python scripts/generar_readme.py   # README.es.md y MODEL_CARD.md desde reports/
 pytest -q -p no:cacheprovider
 ```
 
-**API** (funciona en un clon sin descargar datos: los modelos versionados pesan < 3 MB):
+**API** (funciona en un clon sin descargar datos: `python ../scripts/artifacts.py fetch --project deteccion-fraude-tarjetas` baja los modelos, < 3 MB):
 
 ```bash
 uvicorn api.main:app --port 8000

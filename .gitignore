@@ -8,3 +8,20 @@ __pycache__/
 .vscode/
 Thumbs.db
 desktop.ini
+
+# Large artifacts (trained models, Power BI files, processed data) are not stored in Git.
+# They are published in the GitHub Release "artifacts-v1": see artifacts.json and scripts/artifacts.py.
+*.joblib
+*.npz
+*.npy
+*.onnx
+*.pt
+*.pbix
+/demanda-citibike-pronostico/data/procesados/demanda_horaria.parquet
+/demanda-citibike-pronostico/reports/predicciones_cv.parquet
+/demanda-citibike-pronostico/reports/predicciones_test.parquet
+/deteccion-fraude-tarjetas/models/lgbm_servido.txt
+/deteccion-fraude-tarjetas/reports/predicciones_prueba.parquet
+/deteccion-fraude-tarjetas/reports/predicciones_validacion.parquet
+/eurosat-uso-de-suelo/reports/predicciones_test.parquet
+/recomendador-movielens/reports/metricas_por_usuario.parquet

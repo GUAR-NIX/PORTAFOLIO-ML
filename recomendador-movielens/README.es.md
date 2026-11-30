@@ -220,7 +220,7 @@ El modelo entrenado viene en `models/` (12 MB: factores, vectores de contenido, 
 │   └── servicio.py        recomendador servible (lo usan la API y la app)
 ├── api/main.py            FastAPI
 ├── app/app.py             Streamlit
-├── models/                paquete liviano (12 MB versionados): factores, vectores, usuarios demo, metadata; el resto se genera
+├── models/                paquete liviano (12 MB, en el Release `artifacts-v1`): factores, vectores, usuarios demo, metadata; el resto se genera
 ├── notebooks/             3 notebooks ejecutados
 ├── reports/               búsquedas, métricas de prueba (por segmento y por usuario), IC del bootstrap pareado, figuras
 ├── tests/                 43 pruebas: métricas a mano, partición sin fuga, modelos con datos sintéticos, paquete incompleto, API
@@ -231,7 +231,7 @@ El modelo entrenado viene en `models/` (12 MB: factores, vectores de contenido, 
 
 **MovieLens 25M** — GroupLens Research, Universidad de Minnesota: <https://grouplens.org/datasets/movielens/25m/> · archivo <https://files.grouplens.org/datasets/movielens/ml-25m.zip>. 25.000.095 calificaciones y 1.093.360 etiquetas de 162.541 usuarios sobre 62.423 películas (59.047 con calificaciones), enero 1995 – noviembre 2019, más el Tag Genome (15,6 M puntajes de relevancia de 1.128 etiquetas para 13.816 películas).
 
-**Licencia:** el **código** de este repositorio es MIT (ver [LICENSE](LICENSE)). Los **datos** siguen su propia licencia: según el [README oficial](https://files.grouplens.org/datasets/movielens/ml-25m-README.html) de MovieLens, se permite el uso para investigación y educación, sin fines comerciales, citando la fuente; **no se puede redistribuir** el dataset. Por eso los datos no se versionan, `descargar_datos.py` los baja del sitio oficial, y los tres archivos de `models/` que contienen títulos o calificaciones (`peliculas.parquet`, `demo_positivos.npz`, `demo_vistos.npz`) tampoco se suben y se generan con `python generar_demo.py`. Lo que sí se versiona son parámetros del modelo (factores de películas y de 1.500 usuarios anónimos identificados solo por un número) y métricas agregadas.
+**Licencia:** el **código** de este repositorio es MIT (ver [LICENSE](LICENSE)). Los **datos** siguen su propia licencia: según el [README oficial](https://files.grouplens.org/datasets/movielens/ml-25m-README.html) de MovieLens, se permite el uso para investigación y educación, sin fines comerciales, citando la fuente; **no se puede redistribuir** el dataset. Por eso los datos no se versionan, `descargar_datos.py` los baja del sitio oficial, y los tres archivos de `models/` que contienen títulos o calificaciones (`peliculas.parquet`, `demo_positivos.npz`, `demo_vistos.npz`) tampoco se suben y se generan con `python generar_demo.py`. Lo que sí se publica (en el Release `artifacts-v1`) son parámetros del modelo (factores de películas y de 1.500 usuarios anónimos identificados solo por un número) y métricas agregadas.
 
 Cita: F. Maxwell Harper y Joseph A. Konstan (2015). *The MovieLens Datasets: History and Context.* ACM Transactions on Interactive Intelligent Systems 5(4): 19. DOI [10.1145/2827872](https://doi.org/10.1145/2827872).
 

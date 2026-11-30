@@ -7,7 +7,7 @@
 - **Calibración:** escalado por temperatura ajustado en **validación** para cada componente (T = 0,72 en el fine-tuning y 2,00 en la fusión) y otra vez para la mezcla (T = 0,85).
 - **Inferencia:** ONNX Runtime en CPU con 4 hilos. Los dos grafos ONNX incluyen el reescalado a 96×96 y la normalización. La latencia del componente fine-tuned es de 0,94 ms por imagen individual, frente a 5,84 ms en PyTorch.
 - **Versión:** 2.0.0 · **Licencia del código:** MIT (ver `LICENSE`); los datos siguen su propia licencia.
-- **Artefactos versionados en `models/` (≈17 MB):**
+- **Artefactos en `models/` (≈17 MB, publicados en el Release `artifacts-v1`):**
   - `clasificador_eurosat.joblib`;
   - `mobilenetv3_eurosat_finetuned.onnx`;
   - `mobilenetv3_imagenet_extractor.onnx`;

@@ -77,7 +77,7 @@ Para contrastar las cifras: con 23 meses de ventana, los usuarios tienen muchos 
 ## Reproducibilidad
 
 - `python descargar_datos.py` (verifica el MD5 oficial) y luego `python -m recomendador.entrenar` (semilla 42, ~1 h la primera vez en 6 núcleos; reanuda si se corta).
-- Paquete servido en `models/`: `factores.npz` (factores ALS, IDF BM25, genome reducido, géneros), `demo_usuarios.npz` (factores de 1.500 usuarios anónimos) y `metadata.json` con hiperparámetros y métricas, que sí se versionan (12 MB). `peliculas.parquet`, `demo_positivos.npz` y `demo_vistos.npz` llevan títulos y calificaciones de MovieLens, que no se pueden redistribuir: se generan con `python generar_demo.py` tras `python descargar_datos.py`. Sin ellos la API responde `503` con ese mensaje.
+- Paquete servido en `models/`: `factores.npz` (factores ALS, IDF BM25, genome reducido, géneros), `demo_usuarios.npz` (factores de 1.500 usuarios anónimos) y `metadata.json` con hiperparámetros y métricas, que se publican (12 MB; los binarios en el Release `artifacts-v1`). `peliculas.parquet`, `demo_positivos.npz` y `demo_vistos.npz` llevan títulos y calificaciones de MovieLens, que no se pueden redistribuir: se generan con `python generar_demo.py` tras `python descargar_datos.py`. Sin ellos la API responde `503` con ese mensaje.
 - 43 pruebas automáticas: métricas calculadas a mano, partición sin fuga, modelos con datos sintéticos de estructura conocida (incluido el fold-in con BM25), el aviso por paquete incompleto y la API con el paquete completo.
 
 ## Mantenimiento recomendado

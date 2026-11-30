@@ -1,0 +1,106 @@
+{
+  "repository": "GUAR-NIX/PORTAFOLIO-ML",
+  "release": "artifacts-v1",
+  "files": [
+    {
+      "path": "bank-marketing-umbral-costo/models/modelo_campana.joblib",
+      "size": 143458,
+      "sha256": "10c9336c957cd872fea42ccb6105fc1f48f7ab68373b803a52c112ee0fe3bdbc"
+    },
+    {
+      "path": "clv-retail-bgnbd/models/modelo_clv.joblib",
+      "size": 2131,
+      "sha256": "e83bc11ad7f92b2a6e9ca9650978957ba2cd7bfbf9487692e3efd62a832f64dc"
+    },
+    {
+      "path": "demanda-citibike-pronostico/data/procesados/demanda_horaria.parquet",
+      "size": 7785296,
+      "sha256": "9f6ff1782d1eb7fcdf3437861b238fd6bb88a311d654284e56143650e83c3548"
+    },
+    {
+      "path": "demanda-citibike-pronostico/models/modelo_1h.joblib",
+      "size": 2093865,
+      "sha256": "3e52b540ab91dffea768313fd6cbe427379e58092e50883509ce54acc229071b"
+    },
+    {
+      "path": "demanda-citibike-pronostico/models/modelo_lgbm.joblib",
+      "size": 2516979,
+      "sha256": "01283375db6b41e7d8a70375dacf0ad23be2230d4a541e198e115b1b4f703aab"
+    },
+    {
+      "path": "demanda-citibike-pronostico/reports/predicciones_cv.parquet",
+      "size": 1749327,
+      "sha256": "32870727c9ae8e715facbb4f4deb78d0b246b156e4df59d10880ae03c2db6f64"
+    },
+    {
+      "path": "demanda-citibike-pronostico/reports/predicciones_test.parquet",
+      "size": 2258915,
+      "sha256": "6864af54eab4c255375d21d0353853b783af91ddb236678b25a7201914249288"
+    },
+    {
+      "path": "deteccion-fraude-tarjetas/models/autoencoder.npz",
+      "size": 10296,
+      "sha256": "eaf70e0e1ddf199a9c1107187965cc1a3ca0f5b63ea585bbb9496f1fdc23ef70"
+    },
+    {
+      "path": "deteccion-fraude-tarjetas/models/lgbm_servido.txt",
+      "size": 2360950,
+      "sha256": "4d6066f057fbc939d9eea8c7c18e10dcd2d4e5243f852f3d00e61a6bd0205811"
+    },
+    {
+      "path": "deteccion-fraude-tarjetas/reports/predicciones_prueba.parquet",
+      "size": 5524171,
+      "sha256": "2f7de6d89d9533dedc33594a72c536dec609e94aa81623b71d3511813af7d04f"
+    },
+    {
+      "path": "deteccion-fraude-tarjetas/reports/predicciones_validacion.parquet",
+      "size": 5579687,
+      "sha256": "4cc70b581ee13c484ed0fd68a173ee11d4f8458bed98f42be6ecd8a864829dd7"
+    },
+    {
+      "path": "deteccion-fraude-tarjetas/reports/shap_muestra_prueba.npz",
+      "size": 665075,
+      "sha256": "be0d5d24d7c1580351a53ed21587bfa918b1299bb8f673c3f9318f5ec09bba30"
+    },
+    {
+      "path": "eurosat-uso-de-suelo/models/clasificador_eurosat.joblib",
+      "size": 4456532,
+      "sha256": "15c956ebc20eed40f8d93ac57a3aa8794050e410a090fd33f4b209c8fe01e4bb"
+    },
+    {
+      "path": "eurosat-uso-de-suelo/models/mobilenetv3_eurosat_finetuned.onnx",
+      "size": 4321771,
+      "sha256": "d35912d9b685cbc844e4946b6b7dba7b2c720419b371f46cf733ad42aa0ef3de"
+    },
+    {
+      "path": "eurosat-uso-de-suelo/models/mobilenetv3_eurosat_finetuned.pt",
+      "size": 4445139,
+      "sha256": "7bf84a963b3a0ff6c08ece61ddd0bef544b5a740ff9fcc27a7f2ee275cfed231"
+    },
+    {
+      "path": "eurosat-uso-de-suelo/models/mobilenetv3_imagenet_extractor.onnx",
+      "size": 3717198,
+      "sha256": "f84086e594a99de0ea4426046ef10ce41a444a6e6162b9de150eb95d2ee5eb76"
+    },
+    {
+      "path": "eurosat-uso-de-suelo/reports/predicciones_test.parquet",
+      "size": 155740,
+      "sha256": "bbfaacb4555531f41db255fb980f1702fe9e2fcf0477915bef06a436388f8573"
+    },
+    {
+      "path": "recomendador-movielens/models/demo_usuarios.npz",
+      "size": 717347,
+      "sha256": "b1fe4d16c0722f974468007fe505bdab6042a79d5d5de26e6a85a8a33854de34"
+    },
+    {
+      "path": "recomendador-movielens/models/factores.npz",
+      "size": 11322524,
+      "sha256": "514b373054c50bac0bd12eb5b073bd5d2335454f5b3222ac68729de827c861ec"
+    },
+    {
+      "path": "recomendador-movielens/reports/metricas_por_usuario.parquet",
+      "size": 1174168,
+      "sha256": "b80dfcb2431f59265946c11de31e85fcc257bef075c2c96b5799448c30380840"
+    }
+  ]
+}

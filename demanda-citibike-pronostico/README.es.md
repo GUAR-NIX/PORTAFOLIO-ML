@@ -251,7 +251,7 @@ La API y la app **funcionan en un clon sin descargar nada**: el repositorio incl
 ├── notebooks/                  4 notebooks ejecutados
 ├── tests/                      41 pruebas (datos sintéticos, API con TestClient, verificación de cifras del README)
 ├── data/muestra/               muestra para CI (versionada)
-├── data/procesados/            demanda horaria (Parquet) y estaciones: versionados; lo demás se regenera
+├── data/procesados/            demanda horaria (Parquet, en el Release `artifacts-v1`) y estaciones; lo demás se regenera
 ├── data/raw/                   clima horario (versionado) y CSV de viajes (ignorados por git; .gitkeep)
 ├── models/                     modelo_lgbm.joblib (día siguiente) y modelo_1h.joblib (comparación)
 └── reports/                    figuras, CSV, predicciones en Parquet y resultados.json

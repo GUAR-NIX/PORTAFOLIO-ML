@@ -273,7 +273,7 @@ La app permite subir un parche o elegir una de las 50 muestras de prueba. Muestr
 
 ![App Streamlit](reports/figures/11_app_streamlit.png)
 
-**Modelos versionados:** `models/` pesa unos 17 MB:
+**Modelos (Release `artifacts-v1`, `python ../scripts/artifacts.py fetch --project eurosat-uso-de-suelo`):** `models/` pesa unos 17 MB:
 - `clasificador_eurosat.joblib` (4,5 MB);
 - `mobilenetv3_eurosat_finetuned.pt` (4,4 MB, para el Grad-CAM);
 - los dos ONNX.
