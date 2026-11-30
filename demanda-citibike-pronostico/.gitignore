@@ -18,10 +18,9 @@ desktop.ini
 !/data/raw/.gitkeep
 !/data/raw/clima_nyc_horario.csv
 
-# Datos procesados: se versiona lo que la API y la app leen para funcionar en un clon
-# (demanda horaria 7,8 MB + catálogo de estaciones); el resto se regenera con el pipeline.
+# Datos procesados: se versiona el catálogo de estaciones; la demanda horaria (7,8 MB) está en el Release
+# artifacts-v1 (python ../scripts/artifacts.py fetch --project demanda-citibike-pronostico); el resto se regenera.
 /data/procesados/*
-!/data/procesados/demanda_horaria.parquet
 !/data/procesados/estaciones.csv
 !/data/procesados/resumen_ingesta.json
 
