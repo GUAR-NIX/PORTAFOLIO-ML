@@ -1,4 +1,4 @@
-🇪🇸 **Español** · 🇺🇸 [English (summary)](README.md)
+🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
 # 💎 ¿Quién sigue vivo y cuánto vale? CLV y retención en retail (BG/NBD + Gamma-Gamma)
 
@@ -265,6 +265,7 @@ py -3.14 -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 pip install -e .
+python ..\scripts\artifacts.py fetch --project clv-retail-bgnbd   # modelo entrenado desde el Release artifacts-v1
 pytest                                   # 31 pruebas automáticas
 uvicorn api.main:app --reload            # API en http://localhost:8000/docs
 streamlit run app/app.py                 # app en http://localhost:8501
@@ -289,7 +290,7 @@ python -m clv.entrenar                   # re-entrena todo y regenera figuras y 
 │   └── predecir.py        motor de valoración usado por la API y la app
 ├── api/main.py            servicio FastAPI (/salud, /modelo, /valorar, /priorizar)
 ├── app/app.py             app Streamlit (ficha por cliente, simulador y cartera)
-├── models/                modelo_clv.joblib y metadata.json
+├── models/                modelo_clv.joblib (desde el Release) y metadata.json
 ├── notebooks/             3 notebooks ejecutados
 ├── reports/               9 figuras + captura de la app, 14 tablas CSV y resultados.json
 ├── tests/                 31 pruebas (datos, matemática BTYD, evaluación, políticas, bootstrap, API y app)

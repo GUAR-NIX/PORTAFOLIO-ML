@@ -22,7 +22,7 @@ Six projects on public data with confidence intervals, explicit baselines and te
 | **A model behind an API** | [Card fraud detection](deteccion-fraude-tarjetas/README.md) · [API code](deteccion-fraude-tarjetas/api) |
 | **Validation discipline** | [Cost-based threshold](bank-marketing-umbral-costo/README.md): the temporal test that lowers the headline figure |
 | **How it is checked** | [CI workflow](.github/workflows/ci.yml): Ruff, Markdown links and the tests of the six projects, including their APIs |
-| **Design and decisions** | The full README of each project (Spanish) has the architecture, limits and reproduction commands |
+| **Design and decisions** | The README of each project has the architecture, decisions, limits and reproduction commands, in English and Spanish |
 
 ## How results were measured
 
@@ -43,8 +43,9 @@ cd <project>
 
 Trained models and processed tables are not stored in Git: they are assets of the [`artifacts-v1` release](https://github.com/GUAR-NIX/PORTAFOLIO-ML/releases/tag/artifacts-v1), listed with their size and SHA-256 in [`artifacts.json`](artifacts.json).
 
-Each project has its own README, tests and `docs/GUIA_PASO_A_PASO.md` (Spanish). Raw data are not versioned: a script gets them from
-the official source. The English page of each project is a summary; the full documentation is in Spanish.
+Each project has its own README (full version in English, `README.md`, and in Spanish, `README.es.md`), tests and a
+step-by-step guide in `docs/GUIA_PASO_A_PASO.md` (Spanish). Raw data are not stored in Git: a script downloads them from the
+official source.
 See [CONTRIBUTING.md](CONTRIBUTING.md) to run the checks.
 
 ## Author

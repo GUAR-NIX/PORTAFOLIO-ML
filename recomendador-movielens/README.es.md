@@ -1,4 +1,4 @@
-🇪🇸 **Español** · 🇺🇸 [English (summary)](README.md)
+🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
 # 🎬 ¿Qué película ver ahora? Recomendador sobre MovieLens 25M
 
@@ -192,6 +192,7 @@ Guía detallada para Windows y preguntas de entrevista: **[docs/GUIA_PASO_A_PASO
 ```bash
 python -m venv .venv && .venv\Scripts\activate
 pip install -r requirements.txt
+python ../scripts/artifacts.py fetch --project recomendador-movielens   # paquete del modelo (12 MB) desde el Release
 python descargar_datos.py                # 262 MB desde GroupLens → data/raw/ (1,2 GB)
 python generar_demo.py                   # ~2 min: crea los 3 archivos de models/ que llevan datos de MovieLens
 pytest                                   # pruebas (las de la API se omiten si faltan esos 3 archivos)
@@ -200,7 +201,7 @@ streamlit run app/app.py                 # app
 python -m recomendador.entrenar          # (opcional) búsqueda + prueba + modelo final: ~1 h la primera vez
 ```
 
-El modelo entrenado viene en `models/` (12 MB: factores, vectores de contenido, usuarios de demostración y metadata). **Tres archivos de ese paquete no se suben al repositorio** porque contienen datos de MovieLens, cuya licencia no permite redistribuirlos: `peliculas.parquet` (títulos y géneros), `demo_positivos.npz` y `demo_vistos.npz` (qué películas calificó cada usuario de demostración). `python generar_demo.py` los reconstruye, idénticos, a partir de los datos descargados del sitio oficial. Si faltan, la API responde `503` con ese mismo mensaje y la app lo muestra en pantalla. Recursos: pico de RAM de ~3 GB (EASE), CPU de 6 núcleos compartida, sin GPU.
+El paquete del modelo entrenado (12 MB: factores, vectores de contenido, usuarios de demostración y metadata) está publicado en el [Release `artifacts-v1`](https://github.com/GUAR-NIX/PORTAFOLIO-ML/releases/tag/artifacts-v1) del repositorio. **Tres archivos de ese paquete no se publican en ningún lado** porque contienen datos de MovieLens, cuya licencia no permite redistribuirlos: `peliculas.parquet` (títulos y géneros), `demo_positivos.npz` y `demo_vistos.npz` (qué películas calificó cada usuario de demostración). `python generar_demo.py` los reconstruye, idénticos, a partir de los datos descargados del sitio oficial. Si faltan, la API responde `503` con ese mismo mensaje y la app lo muestra en pantalla. Recursos: pico de RAM de ~3 GB (EASE), CPU de 6 núcleos compartida, sin GPU.
 
 ## 📁 Estructura
 

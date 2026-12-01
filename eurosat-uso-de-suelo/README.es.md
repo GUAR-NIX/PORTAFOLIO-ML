@@ -1,4 +1,4 @@
-🇪🇸 **Español** · 🇺🇸 [English (summary)](README.md)
+🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
 # 🛰️ Uso de suelo con Sentinel-2 (EuroSAT): índices espectrales vs. Transfer Learning en CPU
 
@@ -278,7 +278,7 @@ La app permite subir un parche o elegir una de las 50 muestras de prueba. Muestr
 - `mobilenetv3_eurosat_finetuned.pt` (4,4 MB, para el Grad-CAM);
 - los dos ONNX.
 
-La API y la app funcionan en un clon recién descargado. Si falta un archivo, la API responde **503** con la instrucción para regenerarlo, y `predecir.py` lanza `ArtefactoNoEncontrado`. Nunca cae en silencio a un modelo peor.
+Tras ese `fetch`, la API y la app funcionan en un clon recién descargado. Si falta un archivo, la API responde **503** con la instrucción para regenerarlo, y `predecir.py` lanza `ArtefactoNoEncontrado`. Nunca cae en silencio a un modelo peor.
 
 ---
 

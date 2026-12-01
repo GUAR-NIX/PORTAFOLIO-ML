@@ -1,4 +1,4 @@
-🇪🇸 **Español** · 🇺🇸 [English (summary)](README.md)
+🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
 # 📞 ¿A quién llamar? Campaña de depósitos a plazo con ML
 
@@ -205,13 +205,14 @@ Guía detallada para Windows: **[docs/GUIA_PASO_A_PASO.md](docs/GUIA_PASO_A_PASO
 python -m venv .venv && .venv\Scripts\activate
 pip install -r requirements.txt
 pip install -e .
-pytest                                   # 30 pruebas (la API funciona con el modelo incluido)
+python ../scripts/artifacts.py fetch --project bank-marketing-umbral-costo   # modelo entrenado (150 KB) desde el Release
+pytest                                   # 30 pruebas
 uvicorn api.main:app --reload            # API
 python descargar_datos.py                # (para re-entrenar) baja el CSV de UCI a data/raw/ (1 MB)
 python -m campana.entrenar               # (opcional) entrenamiento y evaluación completos: ~4 min
 ```
 
-El modelo entrenado viene en `models/` (150 KB), así que la API y sus pruebas funcionan **sin descargar los datos**.
+El modelo entrenado (150 KB) está publicado en el [Release `artifacts-v1`](https://github.com/GUAR-NIX/PORTAFOLIO-ML/releases/tag/artifacts-v1) del repositorio, así que la API y sus pruebas funcionan **sin descargar los datos**.
 
 ## 📁 Estructura
 
@@ -227,7 +228,7 @@ El modelo entrenado viene en `models/` (150 KB), así que la API y sus pruebas f
 │   ├── entrenar.py        todo el pipeline en un comando
 │   └── predecir.py        puntuador usado por la API
 ├── api/main.py            FastAPI
-├── models/                modelo + calibrador + umbral (joblib) y metadata.json
+├── models/                modelo + calibrador + umbral (joblib, desde el Release) y metadata.json
 ├── notebooks/             3 notebooks ejecutados
 ├── reports/               figuras y tablas (comparación, políticas, deciles, sensibilidad, temporal)
 ├── tests/                 30 pruebas: datos, métricas a mano, bootstrap, modelos con datos sintéticos, API

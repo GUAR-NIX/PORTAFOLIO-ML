@@ -1,4 +1,4 @@
-🇪🇸 **Español** · 🇺🇸 [English (summary)](README.md)
+🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
 # 🚲 ¿Cuántas bicis saldrán de cada estación mañana? Pronóstico de demanda por estación y hora (Citi Bike + clima)
 
@@ -220,8 +220,9 @@ Guía detallada para Windows, con preguntas de entrevista: **[docs/GUIA_PASO_A_P
 python -m venv .venv && .venv\Scripts\activate
 pip install -r requirements.txt               # versiones fijadas
 pip install -e .
+python ../scripts/artifacts.py fetch --project demanda-citibike-pronostico   # modelos, demanda horaria y predicciones
 pytest                                       # 41 pruebas
-uvicorn api.main:app --reload                # API (funciona en un clon recién descargado)
+uvicorn api.main:app --reload                # API
 streamlit run app/streamlit_app.py           # app
 
 # Solo para regenerar todo desde cero:
@@ -229,7 +230,7 @@ python descargar_datos.py                    # 12 meses de viajes + clima (reanu
 python -m demanda_citibike.pipeline          # ingesta + 3 backtestings + evaluación (~8 min)
 ```
 
-La API y la app **funcionan en un clon sin descargar nada**: el repositorio incluye el modelo (`models/`), la demanda horaria agregada (`data/procesados/demanda_horaria.parquet`, 7,8 MB, con `estaciones.csv`) y el clima horario (`data/raw/clima_nyc_horario.csv`, 0,3 MB). Los 12 zips y CSV de viajes de `data/raw/` (≈ 17 GB) están ignorados por git y se bajan con `descargar_datos.py` solo si se quiere re-ejecutar la ingesta. Los archivos de `reports/` y `models/` también se regeneran con el pipeline.
+La API y la app **funcionan en un clon sin descargar los viajes**: los modelos (`models/`), la demanda horaria agregada (`data/procesados/demanda_horaria.parquet`, 7,8 MB) y las predicciones del test están publicados en el [Release `artifacts-v1`](https://github.com/GUAR-NIX/PORTAFOLIO-ML/releases/tag/artifacts-v1) del repositorio y los baja el comando `fetch` de arriba (comprobando su SHA-256); `estaciones.csv` y el clima horario (`data/raw/clima_nyc_horario.csv`, 0,3 MB) están en Git. Los 12 zips y CSV de viajes de `data/raw/` (≈ 17 GB) están ignorados por git y se bajan con `descargar_datos.py` solo si se quiere re-ejecutar la ingesta. Los archivos de `reports/` y `models/` también se regeneran con el pipeline.
 
 ## 📁 Estructura
 
@@ -253,7 +254,7 @@ La API y la app **funcionan en un clon sin descargar nada**: el repositorio incl
 ├── data/muestra/               muestra para CI (versionada)
 ├── data/procesados/            demanda horaria (Parquet, en el Release `artifacts-v1`) y estaciones; lo demás se regenera
 ├── data/raw/                   clima horario (versionado) y CSV de viajes (ignorados por git; .gitkeep)
-├── models/                     modelo_lgbm.joblib (día siguiente) y modelo_1h.joblib (comparación)
+├── models/                     modelo_lgbm.joblib (día siguiente) y modelo_1h.joblib (comparación), desde el Release
 └── reports/                    figuras, CSV, predicciones en Parquet y resultados.json
 ```
 

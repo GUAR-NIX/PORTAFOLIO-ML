@@ -1,4 +1,4 @@
-🇪🇸 **Español** · 🇺🇸 [English (summary)](README.md)
+🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
 # 💳 Detección de fraude con tarjetas: anomalías no supervisadas frente a modelos supervisados
 
@@ -245,7 +245,7 @@ POST /puntuar
 ├── src/fraude/                 # config, datos, modelos, metricas, costo, deriva, entrenar, evaluar, graficos, predecir
 ├── api/main.py                 # FastAPI /salud y /puntuar
 ├── app/app.py                  # Streamlit
-├── models/                     # lgbm_servido.txt, autoencoder.npz, metadata.json
+├── models/                     # lgbm_servido.txt, autoencoder.npz (desde el Release), metadata.json
 ├── reports/                    # métricas, costo, sensibilidad, pocas etiquetas, SHAP, deriva, predicciones, figures/
 ├── notebooks/                  # 01 datos y deriva · 02 modelos y pocas etiquetas · 03 costo, SHAP y API
 ├── scripts/                    # generar_notebooks.py, generar_readme.py
